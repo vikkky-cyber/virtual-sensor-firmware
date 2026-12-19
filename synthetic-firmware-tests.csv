@@ -1,0 +1,9 @@
+sample_id,timestamp,sensor,value,threshold,status,test_category
+SAMPLE-9101,2026-01-03T08:00:00Z,voltage,50,50,open,boundary
+SAMPLE-9102,2026-01-03T09:00:00Z,current,40,40,open,boundary
+SAMPLE-9103,2026-01-03T10:00:00Z,temperature,40,50,open,recovery
+SAMPLE-9104,2026-01-03T11:00:00Z,temperature,75,50,pending,recovery
+SAMPLE-9105,2026-01-03T12:00:00Z,temperature,45,50,closed,recovery
+SAMPLE-9106,2026-01-03T13:00:00Z,current,200,50,open,fault
+SAMPLE-9107,2026-01-03T14:00:00Z,current,abc,50,open,fault
+SAMPLE-9108,2026-01-03T15:00:00Z,current,30,50,closed,fault
